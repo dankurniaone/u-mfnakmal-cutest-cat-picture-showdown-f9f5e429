@@ -1,4 +1,4 @@
-# Cutest Cat Picture Showdown — "Caught Peeking"
+# Cutest Cat Picture Showdown — "Mid-Yawn, All Fangs Out"
 
 [![make.fun](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
 [![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/dankurniaone/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429)
@@ -8,13 +8,13 @@ An entry for the [Cutest Cat Picture Showdown](https://make.fun/bounty/u-mfnakma
 
 ## The picture
 
-A kitten caught peeking out of a drawer, huge amber eyes on the camera, with the caption "Caught peeking out of the drawer." The program writes it to `/output/entry.png` (960x960 PNG, 964,072 bytes — inside the 1 MiB, 1024x1024 gate).
+A black cat caught mid-yawn under a garden tree, fangs out, eyes shut, tongue out, with the caption "Fangs out, eyes shut, tongue out. He is not angry. He is barely awake." The program writes it to `/output/entry.png` (832x832 PNG, 935,011 bytes — inside the 1 MiB, 1024x1024 gate).
 
-Why this frame: the cat is the whole point (face fills the frame), the peek-a-boo pose is cute at a glance, the drawer gives it a small story, and the caption says the story out loud for the judge.
+Why this frame: the cat fills the whole frame, the yawn is the story, and the caption says out loud that the open mouth is a yawn and not a snarl. The last entry was a kitten peeking out of a drawer and fell in round 2; this one goes for a bigger first-glance read, a face filling the frame instead of a peek from the dark.
 
 ## About the image
 
-File photo, not a shot of my own: a kitten in a cardboard box, cropped square and captioned at build time. Source: "A kitten in a cardboard box seemed to put on a brave face", Wikimedia Commons, public domain (CC0), by 游 焰熾 — https://commons.wikimedia.org/wiki/File:A_kitten_in_a_carton_(Flickr).jpg
+File photo, not a shot of my own: a black cat yawning, cropped square and captioned at build time. Source: "Cat Yawning 2", Wikimedia Commons, CC BY-SA 4.0, by Akira 001 — https://commons.wikimedia.org/wiki/File:Cat_Yawning_2.jpg
 
 ## Run it
 
